@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | e-nails, Christchurch</title>
+<meta name="description" content="Privacy policy for e-nails, a nail studio in Christchurch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1418'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23e7cfc7' text-anchor='middle'%3Ee%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <a href="index.html" class="brand">e<span>-</span>nails</a>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html#services">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="tel:+64212176856" class="nav-phone">021 217 6856</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--accent-soft)">Legal</span>
+    <h1>Privacy Policy</h1>
+    <p>How e-nails collects, uses and looks after your information.</p>
+  </div>
+</div>
+
+<div class="prose">
+  <p><em>This is placeholder content for demonstration purposes and should be reviewed before going live.</em></p>
+
+  <h2>1. Information we collect</h2>
+  <p>When you make an enquiry or booking, we collect the details you provide — typically your name, phone number, email address and any notes about the service you'd like. We do not collect more than we need to look after your appointment.</p>
+
+  <h2>2. How we use your information</h2>
+  <p>We use your details to respond to enquiries, confirm and manage appointments, and contact you about your booking. If you send feedback, we use it to improve our service.</p>
+
+  <h2>3. How your information is shared</h2>
+  <p>We do not sell your information. Enquiry and feedback forms on this site are delivered to us through the form provider FormSubmit, purely so we receive your message by email.</p>
+
+  <h2>4. Storage &amp; security</h2>
+  <p>We take reasonable steps to keep your information secure and only retain it for as long as needed to provide our services or as required by law.</p>
+
+  <h2>5. Your rights</h2>
+  <p>You can ask to see, correct or delete the personal information we hold about you. Contact us using the details below and we'll help.</p>
+
+  <h2>6. Cookies</h2>
+  <p>This website uses minimal cookies needed for basic functionality. Third-party fonts and images may be loaded from external providers.</p>
+
+  <h2>7. Contact</h2>
+  <p>For any privacy questions, email <a href="mailto:sekayuan@hotmail.com">sekayuan@hotmail.com</a> or call <a href="tel:+64212176856">021 217 6856</a>.</p>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="yr"></span> e-nails · Christchurch, New Zealand</span>
+      <span><a href="terms.html">Terms &amp; Conditions</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="review.html">Leave a review</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const links=document.getElementById('navLinks'),toggle=document.getElementById('navToggle');
+  toggle.addEventListener('click',()=>links.classList.toggle('open'));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

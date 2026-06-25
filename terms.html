@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms &amp; Conditions | e-nails, Christchurch</title>
+<meta name="description" content="Terms and conditions for e-nails, a nail studio in Christchurch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1418'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23e7cfc7' text-anchor='middle'%3Ee%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <a href="index.html" class="brand">e<span>-</span>nails</a>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html#services">Services</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="tel:+64212176856" class="nav-phone">021 217 6856</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--accent-soft)">Legal</span>
+    <h1>Terms &amp; Conditions</h1>
+    <p>Please read these terms before booking an appointment with e-nails.</p>
+  </div>
+</div>
+
+<div class="prose">
+  <p><em>This is placeholder content for demonstration purposes and should be reviewed before going live.</em></p>
+
+  <h2>1. About these terms</h2>
+  <p>These terms apply to appointments and services provided by e-nails ("we", "us", "our"), a nail studio based in Christchurch, New Zealand. By booking with us you agree to these terms.</p>
+
+  <h2>2. Bookings &amp; appointments</h2>
+  <p>Appointments can be requested by phone or through the enquiry form on this website. A booking is confirmed once we reply to you. Please arrive on time so we can complete your service without affecting other clients.</p>
+
+  <h2>3. Cancellations</h2>
+  <p>If you need to change or cancel, please let us know as early as you can so the time can be offered to someone else. Repeated late cancellations or no-shows may affect future bookings.</p>
+
+  <h2>4. Services &amp; results</h2>
+  <p>We take care to deliver a quality result, but the longevity of any nail service depends in part on aftercare and individual nail condition. If you have any concerns with your set, contact us promptly and we will do our best to help.</p>
+
+  <h2>5. Health &amp; safety</h2>
+  <p>Please tell us about any allergies, skin conditions or recent nail damage before your appointment. We may decline a service where it is not safe to proceed.</p>
+
+  <h2>6. Payment</h2>
+  <p>Payment is due at the time of service unless otherwise agreed. Pricing is confirmed before your appointment begins.</p>
+
+  <h2>7. Changes to these terms</h2>
+  <p>We may update these terms from time to time. The current version will always be available on this page.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about these terms? Email <a href="mailto:sekayuan@hotmail.com">sekayuan@hotmail.com</a> or call <a href="tel:+64212176856">021 217 6856</a>.</p>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="yr"></span> e-nails · Christchurch, New Zealand</span>
+      <span><a href="terms.html">Terms &amp; Conditions</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="review.html">Leave a review</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const links=document.getElementById('navLinks'),toggle=document.getElementById('navToggle');
+  toggle.addEventListener('click',()=>links.classList.toggle('open'));
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
